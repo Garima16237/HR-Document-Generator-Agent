@@ -5,11 +5,24 @@ import streamlit as st
 class HRDocumentAgent:
     """
     Agentic HR Document Generator
-    - Intent classification
+
+    Purpose:
+    - Acts as the Document Agent in the HR Agent ecosystem
+    - Generates compliant HR documents such as Offer, Promotion, Warning, etc.
+
+    Capabilities:
+    - Intent classification (Planner Agent)
     - Document-type reasoning
-    - Controlled generation
-    - Iterative refinement
+    - Controlled, policy-driven generation
+    - Human-in-the-loop refinement
     """
+
+    # 🔹 Agent Metadata (ADDED – does not affect existing logic)
+    AGENT_NAME = "Document Agent"
+    AGENT_DESCRIPTION = (
+        "Manages, generates, and refines official HR documents "
+        "with policy compliance and professional formatting."
+    )
 
     def __init__(self):
         # ✅ Groq client (NO base_url)
